@@ -13,5 +13,5 @@ Product Backlog:
 6. Login if already registered
 
 
-Sprint Backlog:
+Sprint Backlog
    
