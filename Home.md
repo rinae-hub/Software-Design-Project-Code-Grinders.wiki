@@ -1,7 +1,11 @@
 Welcome to the Software-Design-Project-Code-Grinders wiki!
 # Product description:
 
-* Web app for honors students, doing the research. They will just look at the generated data in the form of graph or chart , interpret it and make decisions. 
+* Web app for honors students, doing the research. They will just look at the generated data in the form of graph or chart , interpret it and make decisions.
+
+*Analyzing future end-product
+
+ 
 
 Product Backlog:
 
