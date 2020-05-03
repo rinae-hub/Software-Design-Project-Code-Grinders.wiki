@@ -1,6 +1,13 @@
 Welcome to the Software-Design-Project-Code-Grinders wiki!
 
 ![análysi2](https://user-images.githubusercontent.com/61417816/80920987-a3f94800-8d73-11ea-95d4-ab95602d3245.png)
+
+1. What is análysi?
+2. What is it used for?
+3. What problem does it solve?
+
+
+
 # Product description:
 
 * Web app for honors students, doing the research. They will just look at the generated data in the form of graph or chart , interpret it and make decisions.
