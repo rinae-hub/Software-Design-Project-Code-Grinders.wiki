@@ -1,3 +1,4 @@
-1.[Architectures](#Architecture)
-#Architectures
-### Activity Diagram
+### Information presented below is about how the web app works
+
+# Architecture
+* 
