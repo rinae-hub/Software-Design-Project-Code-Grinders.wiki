@@ -26,8 +26,9 @@ Product Backlog:
 6. Login if already registered
 7. create a story board 
 
+
+# What is it used for?
+
 Sprint1  Backlog
 1.We decided to create a story board of the required product
 2.create blueprint of the product
-
-# What is it used for?
