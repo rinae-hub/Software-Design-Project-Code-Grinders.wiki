@@ -1,1 +1,3 @@
-1.Flow charts
+1.[Architectures](#Architecture)
+#Architectures
+### Activity Diagram
