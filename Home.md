@@ -9,14 +9,18 @@ Welcome to the Software-Design-Project-Code-Grinders wiki!
 
 # What is análysi?
 
-It is a Web app designed for honours students, doing the research. The app itself has already generated the given data and they will just look at the generated type of bar graph of interest, interpret it and make decisions.
+It is a Web app designed for honours students, which is part of their research. The web itself has already generated the given data and they will just look at any type of bar graph of interest presented, then interpret it and make decisions.
 
 ## What is it used for?
 
-It is used to give out information easy to users, without hard work.
+It is used for research purposes, to ease up the process by just interpreting information presented by the graph.
+* The instruct can know that all his/her students have access to the data, since all student will have to reference where they got the data
 
 ## What problem does it solve?
-A huge amount of unstructured and unprocessed data can lead to too much time to put the data in order
+* Users saves time and energy
+* Reliable and effective
+
+You can imagine having unstructured and unprocessed data, it requires a lot of time and energy to process it. The análysi is the platform where the user can not only acquire information faster, but also effective and reliable tools to like it was said above
  
 
 
