@@ -1,6 +1,6 @@
 Welcome to the Software-Design-Project-Code-Grinders wiki!
 
-![análysi](https://user-images.githubusercontent.com/61417816/80920111-f172b680-8d6d-11ea-894e-6c1a89f1be80.png)|with=100
+![análysi2](https://user-images.githubusercontent.com/61417816/80920987-a3f94800-8d73-11ea-95d4-ab95602d3245.png)
 # Product description:
 
 * Web app for honors students, doing the research. They will just look at the generated data in the form of graph or chart , interpret it and make decisions.
