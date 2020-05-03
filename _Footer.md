@@ -1,11 +1,9 @@
-Sprint 2
-we created diagrams
 
 *Analyzing future end-product
 
  
 
-Product Backlog:
+Analysi Backlog:
 
 1. Users must be able to choose the type of model
 2. Choose the variable
