@@ -1,7 +1,6 @@
 Welcome to the Software-Design-Project-Code-Grinders wiki!
 
-![image](https://user-images.githubusercontent.com/61417816/80919816-5d541f80-8d6c-11ea-95a7-be4db9bf274a.png)
-
+![image](https://user-images.githubusercontent.com/61417816/80919998-495ced80-8d6d-11ea-96d2-0f37f36842b2.png)
 
 
 # Product description:
