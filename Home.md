@@ -3,7 +3,7 @@ Welcome to the Software-Design-Project-Code-Grinders wiki!
 ![análysi2](https://user-images.githubusercontent.com/61417816/80920987-a3f94800-8d73-11ea-95d4-ab95602d3245.png)
 
 1. What is análysi?
-2. [What is it used for?](#anchors-in-markdown)
+2. [What is it used for?](#What-is-it-used-for?)
 3. What problem does it solve?
 4. [Product description](#Product-description)
 
@@ -30,4 +30,4 @@ Sprint1  Backlog
 1.We decided to create a story board of the required product
 2.create blueprint of the product
 
-#anchors in markdown
+# What is it used for?
