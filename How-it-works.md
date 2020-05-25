@@ -12,6 +12,7 @@
 ### Activity Diagram
 ![IMG_20200525_131652](https://user-images.githubusercontent.com/61417816/82808386-3039ef00-9e8a-11ea-8740-d2e9dce8e116.png)
 ### Sequence Diagram
+![IMG_20200525_155837](https://user-images.githubusercontent.com/61417816/82819586-e577a180-9ea0-11ea-809a-d35ec567137b.png)
 ### State Diagram
 ![IMG_20200525_132403](https://user-images.githubusercontent.com/61417816/82808910-3d0b1280-9e8b-11ea-81b0-8967be0bb8a6.png)
 ### Use case Diagram 
