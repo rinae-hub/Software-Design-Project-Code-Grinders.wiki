@@ -1,6 +1,6 @@
 
 # Architecture
-### Information presented by the following diagram is about how the web app works:
+### Information presented by the following diagram is about how the análysis works:
 * [Activity Diagram](#Activity-Diagram)
 * [Sequence Diagram](#Sequence-Diagram)
 * [State Diagram](#State-Diagram)
