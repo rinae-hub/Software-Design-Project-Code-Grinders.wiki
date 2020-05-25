@@ -7,7 +7,7 @@
 * [Use case Diagram](#Use-case-Diagram)
 
 ### Activity Diagram
-
+![IMG_20200525_131652](https://user-images.githubusercontent.com/61417816/82808386-3039ef00-9e8a-11ea-8740-d2e9dce8e116.png)
 ### Sequence Diagram
 ### State Diagram
 ### Use case Diagram 
