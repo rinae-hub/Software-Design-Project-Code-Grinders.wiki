@@ -5,3 +5,5 @@
 * [Sequence Diagram](#Sequence-Diagram)
 * [State Diagram](#State-Diagram)
 * [Use case Diagram](#Use-case-Diagram)
+
+# Sequence Diagram
