@@ -12,3 +12,4 @@
 ### State Diagram
 ![IMG_20200525_132403](https://user-images.githubusercontent.com/61417816/82808910-3d0b1280-9e8b-11ea-81b0-8967be0bb8a6.png)
 ### Use case Diagram 
+![IMG_20200525_132403](https://user-images.githubusercontent.com/61417816/82808910-3d0b1280-9e8b-11ea-81b0-8967be0bb8a6.png)
