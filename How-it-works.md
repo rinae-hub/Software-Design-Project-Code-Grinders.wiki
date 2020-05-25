@@ -6,7 +6,7 @@
 * [State Diagram](#State-Diagram)
 * [Use case Diagram](#Use-case-Diagram)
 * [Deployment Diagram](#Deployment-Diagram)
-* [Component Diagram](#Component Diagram)
+* [Component Diagram](#Component-Diagram)
 
 
 ### Activity Diagram
