@@ -55,12 +55,14 @@ Attendees: Romeo Thema, Dimpho Maduna, Ayanda Tshabalala
 in the next sprint<br />
 <br />
 <br />
+## Sprint Retrospective Meeting:<br />
 # Sprint 3:
 
 ## Daily SCRUM meetings: <br />
 See whatsapp group chat
 ## Backlog refinement meeting:<br/>
 See taiga
+## Sprint Retrospective Meeting:<br />
 # Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
