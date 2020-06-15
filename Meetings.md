@@ -50,6 +50,7 @@ Attendees: Romeo Thema, Dimpho Maduna, Ayanda Tshabalala
 in the next sprint<br />
 <br />
 <br />
+# Sprint 3
 # Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
