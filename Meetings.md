@@ -29,6 +29,8 @@ regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
 ## Sprint Retrospective Meeting:<br />
+Meeting Date: 2nd March 2020<br />
+See SD moodle calendar for proof
 # Sprint 2:
 ## Daily SCRUM meetings: <br />
 See whatsapp and slack group chat
@@ -57,6 +59,8 @@ in the next sprint<br />
 <br />
 <br />
 ## Sprint Retrospective Meeting:<br />
+Meeting Date: 4th May 2020<br />
+See google calender for proof
 # Sprint 3:
 ## Sprint planning meeting:
 ## Daily SCRUM meetings: <br />
@@ -64,6 +68,8 @@ See whatsapp group chat
 ## Backlog refinement meeting:<br/>
 See taiga
 ## Sprint Retrospective Meeting:<br />
+Meeting Date: 25th May 2020<br />
+See google calender for proof
 # Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
