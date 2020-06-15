@@ -31,14 +31,14 @@ regarding meeting the requirements of the client for the first sprint<br />
 Tshabalala
 <br />
 <br />
-## AGENDA:<br />
+##AGENDA:<br />
 • Present to client what we have thus far<br />
 • Understand if we are still in line with the requirements<br />
 • Get additional requirements and the next step<br />
 <br />
 <br />
 
-## OUTCOME:<br />
+##OUTCOME:<br />
 
 • Client is happy with the progress <br />
 • Some misunderstandings about the project were cleared <br />
