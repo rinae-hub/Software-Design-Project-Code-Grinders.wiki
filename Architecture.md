@@ -14,11 +14,10 @@
 ### Sequence Diagram
 
 ### State Diagram
-
 ### Use case Diagram 
 ![IMG_20200525_132916](https://user-images.githubusercontent.com/61417816/82810337-78f3a700-9e8e-11ea-8c28-f8f31bcb2071.png)
 ### Deployment Diagram
-### State Diagram
+
 ### Component Diagram
 
 
