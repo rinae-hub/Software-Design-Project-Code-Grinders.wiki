@@ -1,6 +1,6 @@
 # PROOF OF MEETINGS AND DAILY SCRUM
 
-
+# Sprint 1:
 ##  Sprint planning meeting:
 
 ## Meeting Date: 29th February 2020<br />
@@ -24,6 +24,7 @@ Action points<br />
 regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
+#Sprint 2:
 ## Backlog refinement meeting:
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
@@ -51,7 +52,7 @@ in the next sprint<br />
 ##  Minutes of the meeting with the Tutor <br />
 
 <br />
-
+# Polish 
 ## Meeting date: 08 June 2020
 <br />
 
