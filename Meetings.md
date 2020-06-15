@@ -12,7 +12,7 @@ AGENDA:<br />
 <br />
 • Get additional requirements from the tutor.
 
-OUTCOME:
+OUTCOME:<br />
 Tutor is happy with our progress, but we still need to correct our diagrams and polish our
 project.<br />
 • Some misunderstanding about diagrams were cleared.
