@@ -17,7 +17,7 @@
 
 ![Sqnc Registration](https://user-images.githubusercontent.com/61417816/84644296-470ab900-aeff-11ea-9d34-afaba28891c1.png)
 
-
+![sequence diagram results](https://user-images.githubusercontent.com/61417816/84645030-4aeb0b00-af00-11ea-9564-fbc30c4ccdf4.png)
 
 
 
