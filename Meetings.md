@@ -1,6 +1,8 @@
 # PROOF OF MEETINGS AND DAILY SCRUM
 
 # Sprint 1:
+## Daily SCRUM meetings: <br />
+See slack group chat
 ##  Sprint planning meeting:
 
 ## Meeting Date: 29th February 2020<br />
@@ -48,11 +50,12 @@ Attendees: Romeo Thema, Dimpho Maduna, Ayanda Tshabalala
 in the next sprint<br />
 <br />
 <br />
+# Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
 
 <br />
-# Polish 
+
 ## Meeting date: 08 June 2020
 <br />
 
