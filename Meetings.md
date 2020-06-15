@@ -24,8 +24,8 @@ Action points<br />
 regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
-
-## Meeting Date: 13 May 25, 2020<br />
+## Backlog refinement meeting:
+## Meeting Date: 13 Mar 25, 2020<br />
 <br />
 
 ## Meeting Attendees: Romeo Thema, Dimpho Maduna, Ayanda
@@ -48,7 +48,7 @@ Tshabalala
 in the next sprint<br />
 <br />
 <br />
-# Minutes of the meeting with the Tutor<br />
+# Minutes of the meeting with the Tutor : Consultation<br />
 
 <br />
 
