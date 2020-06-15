@@ -1,43 +1,44 @@
 PROOF OF MEETINGS AND DAILY SCRUM
 
 
+# ****Sprint planning meeting:
 
-Meeting Date: 29th February 2020<br />
+## Meeting Date: 29th February 2020<br />
 <br />
-Attendees: Ayanda, Dimpho, Goseatla, Thendo<br />
-<br />
-
-AGENDA:<br />
-● First team meeting with client<br />
-● Request to change project topic because only too members do machine learning<br />
-● Client briefing us on deliverables for the first sprint<br />
-● Client briefing us about his expectations and discussing potential web page design<br />
+### Attendees: Ayanda, Dimpho, Goseatla, Thendo<br />
 <br />
 
-OUTCOME:<br />
-●Got allocate a new project topic<br />
-●Rough overview of the client’s expectations on paper<br />
-●Client emailed the group the data they will be working with
+## AGENDA:<br />
+●   First team meeting with client<br />
+●   Request to change project topic because only too members do machine learning<br />
+●   Client briefing us on deliverables for the first sprint<br />
+●   Client briefing us about his expectations and discussing potential web page design<br />
+<br />
+
+## OUTCOME:<br />
+●  Got allocate a new project topic<br />
+●  Rough overview of the client’s expectations on paper<br />
+●  Client emailed the group the data they will be working with
 Action points<br />
-●All the team members should be in contact constantly and more research should be done<br />
+●  All the team members should be in contact constantly and more research should be done<br />
 regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
 
-Meeting Date: 13 May 25, 2020<br />
+## Meeting Date: 13 May 25, 2020<br />
 <br />
-Meeting Attendees: Romeo Thema, Dimpho Maduna, Ayanda
+### Meeting Attendees: Romeo Thema, Dimpho Maduna, Ayanda
 Tshabalala
 <br />
 <br />
-AGENDA:<br />
+## AGENDA:<br />
 • Present to client what we have thus far<br />
 • Understand if we are still in line with the requirements<br />
 • Get additional requirements and the next step<br />
 <br />
 <br />
 
-OUTCOME:<br />
+## OUTCOME:<br />
 
 • Client is happy with the progress <br />
 • Some misunderstandings about the project were cleared <br />
@@ -45,15 +46,15 @@ OUTCOME:<br />
 in the next sprint<br />
 <br />
 <br />
-Minutes of the meeting with the Tutor<br />
+# Minutes of the meeting with the Tutor<br />
 
 <br />
 
-Meeting date: 08 June 2020
+## Meeting date: 08 June 2020
 <br />
 
 
-AGENDA:<br />
+## AGENDA:<br />
 
 ● Show the tutor what we have thus far related to diagrams.
 <br />
@@ -61,7 +62,7 @@ AGENDA:<br />
 <br />
 ● Get additional requirements from the tutor.
 
-OUTCOME:<br />
+## OUTCOME:<br />
 
 ●Tutor is happy with our progress, but we still need to correct our diagrams and polish our
 project.<br />
