@@ -30,8 +30,6 @@ regarding meeting the requirements of the client for the first sprint<br />
 <br />
 ## Sprint Retrospective Meeting:<br />
 # Sprint 2:
-## Backlog refinement meeting:<br/>
-See taiga
 ## Daily SCRUM meetings: <br />
 See whatsapp and slack group chat
 ## Backlog refinement meeting:
