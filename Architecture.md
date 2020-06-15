@@ -29,7 +29,8 @@ If the user is found or the user information is not acceptable  then a invalid r
 
 
 
-### State Diagram
+### State Diagram:
+This is the state diagram illustrating  how the primary objective of the web application is achieved.
 ![State_Diagram](https://user-images.githubusercontent.com/61417816/84645785-6d315880-af01-11ea-8780-1d64d9b547ee.png)
 ### Use Case Diagram: <br />
 The use case diagram below shows the available features available on the Análysi web application for a user.
