@@ -1,1 +1,16 @@
-Sprint 1
+PROOF OF MEETINGS AND DAILY SCRUM
+
+
+Minutes of the meeting with the Tutor
+
+Meeting date: 08 June 2020
+
+AGENDA:
+• Show the tutor what we have thus far related to diagrams.
+• Understand if we still correct with what is required.
+• Get additional requirements from the tutor.
+
+OUTCOME:
+Tutor is happy with our progress, but we still need to correct our diagrams and polish our
+project.
+• Some misunderstanding about diagrams were cleared.
