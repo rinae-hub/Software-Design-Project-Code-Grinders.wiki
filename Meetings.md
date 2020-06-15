@@ -27,6 +27,8 @@ regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
 # Sprint 2:
+## Daily SCRUM meetings: <br />
+See slack group chat
 ## Backlog refinement meeting:
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
@@ -51,6 +53,9 @@ in the next sprint<br />
 <br />
 <br />
 # Sprint 3
+
+## Daily SCRUM meetings: <br />
+See slack group chat
 # Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
