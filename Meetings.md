@@ -35,6 +35,7 @@ See SD moodle calendar for proof
 ## Daily SCRUM meetings: <br />
 See whatsapp and slack group chat
 ## Sprint planning meeting:
+Assume it took place in conjunction with daily sprint meetings <br />
 ## Backlog refinement meeting:
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
@@ -63,6 +64,7 @@ Meeting Date: 4th May 2020<br />
 See google calender for proof
 # Sprint 3:
 ## Sprint planning meeting:
+Took place in conjuction with the daily sprint meetings, meeting was set with the client to measure our progress. The client did not like the non-responsiveness. See email screenshots proof of the meeting. <br/>
 ## Daily SCRUM meetings: <br />
 See whatsapp group chat
 ## Backlog refinement meeting:<br/>
