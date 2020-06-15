@@ -25,6 +25,7 @@ If the no row with the data corresponding to the one supplied by the user exists
 If the user is found or the user information is not acceptable  then a invalid response is returned to the web server, and an error message is displayed.
 ![Sqnc Registration](https://user-images.githubusercontent.com/61417816/84644296-470ab900-aeff-11ea-9d34-afaba28891c1.png)
 
+ The sequence diagram below shows how the graphs are generated. It goes into detail on which part of the system interacts to achieve this objective.
 ![sequence diagram results](https://user-images.githubusercontent.com/61417816/84645030-4aeb0b00-af00-11ea-9564-fbc30c4ccdf4.png)
 
 
