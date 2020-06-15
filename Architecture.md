@@ -31,5 +31,7 @@ The use case diagram below shows the available features available on the Análys
 
 ### Component Diagram
 
+![Component](https://user-images.githubusercontent.com/61417816/84645621-23e10900-af01-11ea-88e7-00f52e446fcd.png)
+
 
 
