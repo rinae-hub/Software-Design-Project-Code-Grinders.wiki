@@ -12,9 +12,9 @@
 ### Activity Diagram
 
 ### Sequence Diagram:
-The sequence diagram is for a login system for the web application. It shows how the components of the software interacts with each other via different interfaces to form a functional login system. The user inputs his or username and password in a web page that is rendered by a web server, then the user clicks login. The user-data is then used to query the student table inside the MySQL server stored in a MySQL database. <br />
+The sequence diagram is for a login system for the web application. It shows how the components of the software interact with each other via different interfaces to form a functional login system. The user inputs his or username and password on a web page that is rendered by a web server, then the user clicks login. The user-data is then used to query the student table inside the MySQL server stored in a MySQL database. <br />
 <br />
- If the a row with the data corresponding to the one supplied by the user exists in the student table a response indicating that it was found is sent to the web server, then the user is redirected to the Graph.html. If the user is not found in the database then a not found response is returned in the web server, and the user is requested to supply correct credentials.
+ If the row with the data corresponding to the one supplied by the user exists in the student table a response indicating that it was found is sent to the web server, then the user is redirected to the Graph.html. If the user is not found in the database then a not found response is returned in the web server, and the user is requested to supply correct credentials.
 
 ![Sqnc Login](https://user-images.githubusercontent.com/61417816/84644289-44a85f00-aeff-11ea-91e5-cffe9638502e.png)
 
@@ -35,7 +35,6 @@ The use case diagram below shows the available features available on the Análys
 
 ### Component Diagram
 
-![Component](https://user-images.githubusercontent.com/61417816/84645621-23e10900-af01-11ea-88e7-00f52e446fcd.png)
-
+![ComponentDiagram](https://user-images.githubusercontent.com/61417816/84647358-9fdc5080-af03-11ea-85f2-885722d04519.png)
 
 
