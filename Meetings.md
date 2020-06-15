@@ -32,6 +32,7 @@ regarding meeting the requirements of the client for the first sprint<br />
 # Sprint 2:
 ## Daily SCRUM meetings: <br />
 See whatsapp and slack group chat
+## Sprint planning meeting:
 ## Backlog refinement meeting:
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
@@ -57,7 +58,7 @@ in the next sprint<br />
 <br />
 ## Sprint Retrospective Meeting:<br />
 # Sprint 3:
-
+## Sprint planning meeting:
 ## Daily SCRUM meetings: <br />
 See whatsapp group chat
 ## Backlog refinement meeting:<br/>
