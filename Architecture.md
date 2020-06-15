@@ -10,7 +10,7 @@
 
 
 ### Activity Diagram
-
+![ActivityDiagram](https://user-images.githubusercontent.com/61417816/84647552-e16cfb80-af03-11ea-9dec-2782302fece3.png)
 ### Sequence Diagram:
 The sequence diagram is for a login system for the web application. It shows how the components of the software interact with each other via different interfaces to form a functional login system. The user inputs his or username and password on a web page that is rendered by a web server, then the user clicks login. The user-data is then used to query the student table inside the MySQL server stored in a MySQL database. <br />
 <br />
