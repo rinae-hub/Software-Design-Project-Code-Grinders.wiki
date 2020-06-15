@@ -6,8 +6,8 @@
 4. As a user, I must provide my login credentials i.e. username and password, in order to be granted access to the analysis tool page.
 5. As a user, I would like to simply return to the home page irrespective of which page I am at, in the site.
 
-Note : See taiga for the tasks associated with the user stories
-
+**Note : See taiga for the tasks associated with the user stories
+**
 ### Sprint 2 User Stories:
 
 1. As a user, I should be able to securely leave the site, in order to make sure the analysis tool page is only accessed by authorized users.
@@ -16,3 +16,5 @@ Note : See taiga for the tasks associated with the user stories
 4. As a user, I want the analysis tool page to show me the number of students in the various.
 
 ### Sprint 3 User Stories:
+
+
