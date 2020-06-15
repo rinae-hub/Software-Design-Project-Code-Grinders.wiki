@@ -39,7 +39,7 @@ This the deployment diagram of the web application. It consists of the following
 ![Deployment Diagram](https://user-images.githubusercontent.com/61417816/84645312-a5846700-af00-11ea-80f8-eb14d1a1ffbd.png)
 
 ### Component Diagram:
-
+The component diagram below shows how which components make up the Analysi software and how the interact with each other via the different interfaces. 
 
 ![ComponentDiagram](https://user-images.githubusercontent.com/61417816/84647358-9fdc5080-af03-11ea-85f2-885722d04519.png)
 
