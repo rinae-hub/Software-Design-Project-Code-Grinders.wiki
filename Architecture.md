@@ -20,6 +20,6 @@
 ### Deployment Diagram
 ![IMG_20200525_133811](https://user-images.githubusercontent.com/61417816/82809796-38475e00-9e8d-11ea-868e-990930401702.png)
 ### Component Diagram
-![Component Diagram](https://user-images.githubusercontent.com/61417816/82809988-a724b700-9e8d-11ea-9d22-7b763e914cef.png)
+
 
 
