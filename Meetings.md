@@ -3,6 +3,8 @@
 # Sprint 1:
 ## Daily SCRUM meetings: <br />
 See slack group chat
+## Backlog refinement meeting:<br/>
+See taiga
 ##  Sprint planning meeting:
 
 ## Meeting Date: 29th February 2020<br />
@@ -27,6 +29,8 @@ regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
 # Sprint 2:
+## Backlog refinement meeting:<br/>
+See taiga
 ## Daily SCRUM meetings: <br />
 See whatsapp and slack group chat
 ## Backlog refinement meeting:
@@ -52,10 +56,12 @@ Attendees: Romeo Thema, Dimpho Maduna, Ayanda Tshabalala
 in the next sprint<br />
 <br />
 <br />
-# Sprint 3
+# Sprint 3:
 
 ## Daily SCRUM meetings: <br />
 See whatsapp group chat
+## Backlog refinement meeting:<br/>
+See taiga
 # Polish <br/>
 ## Consultation:
 ##  Minutes of the meeting with the Tutor <br />
