@@ -1,11 +1,11 @@
 PROOF OF MEETINGS AND DAILY SCRUM
 
 
-# ****Sprint planning meeting:
+# Sprint planning meeting:
 
 ## Meeting Date: 29th February 2020<br />
 <br />
-### Attendees: Ayanda, Dimpho, Goseatla, Thendo<br />
+ Attendees: Ayanda, Dimpho, Goseatla, Thendo<br />
 <br />
 
 ## AGENDA:<br />
