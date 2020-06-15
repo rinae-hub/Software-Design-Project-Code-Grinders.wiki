@@ -2,7 +2,7 @@
 
 1. As a user who wants to be a member I must be able to provide the system with my personal details because will be granted access to the website analysis tools.<br/>
 2. As a user I can provide my username and password because I want to have access to the analysis page.
-3. As a user I would like to simply return to the homepage irrespective of which page i am at in the site because this will be convenient for me
+3. As a user I would like to simply return to the homepage irrespective of which page i am at in the site because this will be convenient for me.
 
 
 
