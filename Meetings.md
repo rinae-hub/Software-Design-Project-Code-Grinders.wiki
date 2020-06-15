@@ -1,7 +1,7 @@
-PROOF OF MEETINGS AND DAILY SCRUM
+# PROOF OF MEETINGS AND DAILY SCRUM
 
 
-# Sprint planning meeting:
+##  Sprint planning meeting:
 
 ## Meeting Date: 29th February 2020<br />
 <br />
