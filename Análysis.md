@@ -9,7 +9,7 @@ Welcome to the Software-Design-Project-Code-Grinders wiki!
 
 # What is análysi?
 
-Análysis is a web application designed for academic researchers. The primary aim of the web application it is to make the life of these researchers a lot easier. The web application pregenerate models of a given csv data as dependent variable with time in years as an independent variable, it is up to the researcher to combine one or two dependent variable, then choose the type of graph they would like to use , then click generate. The graph is then displayed. The researcher can then interpret the given graph, extract information of interest on it and quickly make informed decisions, without having to spending hours plotting graphs, then later interpreting them.
+The system is a tool that is used by research students at the University of the Witswatersrand to analyze big data as suggested by its name which means to analyze in Greek.The main aim is to study the enrollment and exclusion rates from previous years by the university in order to aid them in formulating investigation questions
 
 ## What is it used for?
 
