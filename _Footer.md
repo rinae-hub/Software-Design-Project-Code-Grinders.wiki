@@ -6,6 +6,7 @@
 
 
 
+
 ### Sprint 2 User Stories:
 
 1. As a user I should be able to exit the system because I do not want confidential data accessed by unauthorized users.
@@ -21,5 +22,9 @@
 3. As a user I want to see results on the chart because I requested for them to be displayed.
 4. As a user I want to see the actual data when hovering on the graph because I want to ensure its correct.
 5. As a user i want to be able to switch between charts on the same data because i want to compare which chart show results better.
+
+### Other User Stories: 
+1. As a user I want the analysis tool page to show me the number of female students who qualified each year because I want to know which year of study this happens more than others.
+2. As a user I want the analysis tool page to show me the number of male students who qualified each year because I want to know which year of study this happens more than others.
 
 ## ****Note : See taiga for the tasks associated with the user stories****
