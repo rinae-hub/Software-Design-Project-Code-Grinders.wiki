@@ -26,5 +26,7 @@
 ### Other User Stories: 
 1. As a user I want the analysis tool page to show me the number of female students who qualified each year because I want to know which year of study this happens more than others.
 2. As a user I want the analysis tool page to show me the number of male students who qualified each year because I want to know which year of study this happens more than others.
+3. As a user I want the analysis tool page to show me the number of female students who failed each year because I want to know which year of study this happens more than others.
+4. As a user I want the analysis tool page to show me the number of male students who failed each year because I want to know which year of study this happens more than others.
 
 ## ****Note : See taiga for the tasks associated with the user stories****
