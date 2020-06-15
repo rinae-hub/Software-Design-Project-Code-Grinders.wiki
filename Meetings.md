@@ -14,5 +14,5 @@ AGENDA:<br />
 
 OUTCOME:
 Tutor is happy with our progress, but we still need to correct our diagrams and polish our
-project.
+project.<br />
 • Some misunderstanding about diagrams were cleared.
