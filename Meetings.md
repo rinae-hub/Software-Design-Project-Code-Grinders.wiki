@@ -5,9 +5,11 @@ Minutes of the meeting with the Tutor
 
 Meeting date: 08 June 2020
 
-AGENDA:
+AGENDA:<br />
 • Show the tutor what we have thus far related to diagrams.
+<br />
 • Understand if we still correct with what is required.
+<br />
 • Get additional requirements from the tutor.
 
 OUTCOME:
