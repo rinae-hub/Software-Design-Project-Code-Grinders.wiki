@@ -6,30 +6,36 @@ Meeting Date: 29th February 2020<br />
 <br />
 Attendees: Ayanda, Dimpho, Goseatla, Thendo<br />
 <br />
+<br />
 AGENDA:<br />
+<br />
 ● First team meeting with client<br />
 ● Request to change project topic because only too members do machine learning<br />
 ● Client briefing us on deliverables for the first sprint<br />
 ● Client briefing us about his expectations and discussing potential web page design<br />
 <br />
-OUTCOME:<br />
 <br />
+OUTCOME:<br />
+
 ●Got allocate a new project topic<br />
 ●Rough overview of the client’s expectations on paper<br />
 ●Client emailed the group the data they will be working with
 Action points<br />
 ●All the team members should be in contact constantly and more research should be done<br />
 regarding meeting the requirements of the client for the first sprint<br />
-
+<br />
+<br />
+<br />
 Minutes of the meeting with the Tutor<br />
 
 <wbr />
 
 Meeting date: 08 June 2020
 <br />
+<br />
 
 AGENDA:<br />
-<br />
+
 ● Show the tutor what we have thus far related to diagrams.
 <br />
 ● Understand if we still correct with what is required.
@@ -37,7 +43,7 @@ AGENDA:<br />
 ● Get additional requirements from the tutor.
 
 OUTCOME:<br />
-<br />
+
 ●Tutor is happy with our progress, but we still need to correct our diagrams and polish our
 project.<br />
 ● Some misunderstanding about diagrams were cleared.
