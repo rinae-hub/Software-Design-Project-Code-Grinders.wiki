@@ -9,18 +9,20 @@ Welcome to the Software-Design-Project-Code-Grinders wiki!
 
 # What is análysi?
 
-It is a Web app designed for honours students, which is part of their research. The web itself has already generated the given data and they will just look at any type of bar graph of interest presented, then interpret it and make decisions.
+Análysis is a web application designed for academic researchers. The primary aim of the web application it is to make the life of these researchers a lot easier. The web application pregenerate models of a given csv data as dependent variable with time in years as an independent variable, it is up to the researcher to combine one or two dependent variable, then choose the type of graph they would like to use , then click generate. The graph is then displayed. The researcher can then interpret the given graph, extract information of interest on it and quickly make informed decisions, without having to spending hours plotting graphs, then later interpreting them.
 
 ## What is it used for?
 
 It is used for research purposes, to ease up the process by just interpreting information presented by the graph.
-* The instruct can know that all his/her students have access to the data, since all student will have to reference where they got the data
+* The instructor can know that all his/her students have access to the data, since all student will have to reference where they got the data
 
 ## What problem does it solve?
 * Users saves time and energy
 * Reliable and effective
 
-You can imagine having unstructured and unprocessed data, it requires a lot of time and energy to process it. The análysi is the platform where the user can not only acquire information faster, but also effective and reliable tools to like it was said above
+You can imagine having unstructured and unprocessed data, it requires a lot of time and energy to process it. The análysis is the platform where the user can not only acquire information faster, but also get effective and reliable tools to like it was said above.
+
+Hope to see you at the Análysis home page soon !
  
 
 
