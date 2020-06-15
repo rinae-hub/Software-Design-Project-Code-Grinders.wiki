@@ -28,8 +28,7 @@ regarding meeting the requirements of the client for the first sprint<br />
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
 
-## Meeting Attendees: Romeo Thema, Dimpho Maduna, Ayanda
-Tshabalala
+Attendees: Romeo Thema, Dimpho Maduna, Ayanda Tshabalala
 <br />
 <br />
 
