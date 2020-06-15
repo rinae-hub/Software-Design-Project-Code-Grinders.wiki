@@ -28,3 +28,5 @@ More still to come, stay tuned !
 2. As a user, I want the analysis tool page to show me the number of deregistered students each year.
 3. As a user, I want the analysis tool page to show me the number of registered students each year.
 4. As a user, I want the analysis tool page to show me the number of students in the various.
+
+**Sprint 3 User Stories:**
