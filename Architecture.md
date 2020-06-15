@@ -13,7 +13,7 @@
 
 ### Sequence Diagram
 
-[Sequence forl_ogindrawio.pdf](https://github.com/rinae-hub/Software-Design-Project-Code-Grinders/files/4779395/Sequence.forl_ogindrawio.pdf)
+
 
 ### State Diagram
 ### Use case Diagram 
