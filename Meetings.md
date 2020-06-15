@@ -24,7 +24,7 @@ Action points<br />
 regarding meeting the requirements of the client for the first sprint<br />
 <br />
 <br />
-#Sprint 2:
+# Sprint 2:
 ## Backlog refinement meeting:
 ## Meeting Date: 13 Mar 25, 2020<br />
 <br />
