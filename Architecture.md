@@ -12,7 +12,6 @@
 ### Activity Diagram
 
 ### Sequence Diagram
-Ourdocuments/sequence diagram results.png
 
 ### State Diagram
 
